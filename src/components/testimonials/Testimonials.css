@@ -1,0 +1,73 @@
+.clint-box {
+    border-radius: 0 0 60px 0;
+    border: 1px solid rgb(255 255 255 / 42%);
+    padding: 24px;
+    height: 100%;
+}
+.clint-box:hover {
+    background-color: #dc143c;
+    border-color:#dc143c;
+    transition: all ease-in-out 0.8s;
+}
+.clint-box img {
+    margin-bottom: 20px;
+}
+.star-icon {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.star-icon svg {
+    font-size: 15px;
+    color: #e3eb4d;
+    margin-left: 3px;
+}
+
+.clint-box p {
+    color: rgb(255 255 255 / 80%);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 24px;
+}
+.clint-content {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+.clint-img figure {
+    width: 51px;
+    height: 51px;
+    overflow: hidden;
+    border-radius: 50%;
+    margin-right: 12px;
+    margin-bottom: 0;
+}
+.clint-txt h3{
+    color: #d3d3d3;
+font-size: 14px;
+font-weight: 600;
+line-height: 24px;
+margin-bottom: 0px;
+}
+
+.clint-txt p{
+color: #b3b3b3;
+font-size: 14px;
+font-weight: 500;
+line-height: 24px; 
+}
+.slick-slide {
+    margin: 0px 20px;
+}
+
+.slick-slide {
+    height: auto; 
+  }
+  .slick-track {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: stretch;
+  }

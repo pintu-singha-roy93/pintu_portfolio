@@ -1,0 +1,33 @@
+.preloader {
+    height: 100vh;
+    width: 100%;
+    background: #000;
+    position: fixed;
+    color: #fff;
+    left: 0;
+    top: 0;
+    right: 0;
+    z-index: 9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.texts-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-weight: 800;
+    overflow: hidden;
+    color: #fff;
+    flex-direction: column;
+}
+.texts-container .h1 {
+    font-size: 61px !important;
+    display: block;
+}
+.texts-container .h4 {
+    font-size: 31px !important;
+    display: block;
+}

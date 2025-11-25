@@ -1,0 +1,208 @@
+* Tabs Block
+*/
+.tabs-block {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+.about-content .row {
+   align-items: center;
+}
+/**
+* Tabs
+*/
+.tabs {
+   display: flex;
+}
+.tab-col {
+   border-bottom: 1px solid #817f7f;
+   border-top: 1px solid #817f7f;
+   padding-bottom: 11px;
+}
+.tab-hed {
+   padding-top: 15px;
+}
+.tab-rw:last-child {
+   margin-bottom: 0;
+}
+.tab-col {
+   border-right: 1px solid #817f7f;
+}
+.tab-col:nth-child(even){
+   border-right: 0;
+}
+.react-tabs__tab-list {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	width: 21%;
+	margin-top: 19px;
+}  
+ .react-tabs__tab-list li {
+   display: block;
+   margin: 30px 0;
+   padding: 30px 0;
+   border: 0;
+}
+ .react-tabs__tab-list li:first-child {
+   display: block;
+   margin: 0 0 30px 0;
+}
+
+ .react-tabs__tab-list li,
+ .react-tabs__tab-list li:visited {
+   display: flex;
+   border-bottom: none;
+   text-decoration: none;
+   background-color: #000;
+   color: #fff;
+   transition: all 0.2s ease-in-out;
+   word-wrap: break-word;
+}
+.react-tabs__tab-list li {
+   width: 100%;
+   display: block;
+   margin-top: 0.2rem;
+   transform: rotate(270deg);
+   display: inline-block;
+}
+
+ .react-tabs__tab-list li:hover,
+ .react-tabs__tab-list li:focus,
+ .react-tabs__tab-list li:active {
+   border-bottom: none;
+   outline: 0;
+}
+
+ .react-tabs__tab-list li.react-tabs__tab--selected {
+   color: #69acf9;
+}
+
+ .react-tabs__tab-list li:hover:not(.active) {
+   color: #69acf9;
+}
+
+.react-tabs__tab-list li {
+   width: 100%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   background: #1b2c40;
+   font-weight: 700;
+}
+
+ .react-tabs__tab-list li a > span.tab-label {
+   display: none;
+}
+.react-tabs__tab:focus::after {
+	display: none;
+}
+.react-tabs__tab--selected {
+	border: 0;
+}
+.react-tabs__tab-list {
+	border: 0;
+}
+.tabs div.entry-content {
+   width: 100%;
+   background-color: #000;
+   padding: 1rem;
+   display: none;
+   word-wrap: break-word;
+}
+
+
+.tabs div.active {
+   display: block;
+}
+
+.tabs div.active.active-content {
+   display: block;
+   opacity: 1;
+}
+@media (min-width: 576px) {
+
+
+    .react-tabs__tab-list li a {
+       flex-wrap: wrap;
+   }
+
+    .react-tabs__tab-list li a > span {
+       width: 100%;
+   }
+
+    .react-tabs__tab-list li a > span.tab-label {
+       width: 100%;
+       display: block;
+       margin-top: 0.2rem;
+       transform: rotate(270deg);
+       display: inline-block;
+   }
+}
+@media (min-width: 768px) {
+
+   body {
+       font-size: 1.125rem;
+   }
+
+}
+@media (min-width: 992px) {
+
+   .tabs {
+       width: 800px;
+   }
+}
+
+.tab-hed {
+   display: flex;
+   justify-content: space-between;
+   margin-bottom: 5px;
+   color: #fff;
+   font-size: 20px;
+}
+.tab-hed-content p {
+   font-size: 17px;
+   line-height: 1.8;
+   color: #fff;
+}
+.counter {
+   background: #1b3b60;
+   height: 100%;
+   border-radius: 0 0 30px 0;
+}
+
+/* counter */
+
+#counter {
+   text-align: center;
+   display: flex;
+   align-items: center;
+   flex-direction: column;
+   justify-content: center;
+   padding: 1px 0px;
+   width: 100%;
+}
+#counter .item {
+   margin: 10px;
+   text-align: center;
+   width: 100%;
+   border-bottom: 1px solid #fff;
+   padding-bottom: 10px;
+}
+#counter .item:last-child {
+   border-bottom: 0;
+}
+ #counter .item .count{
+   color: #ffffff;
+   margin-bottom: 5px;
+   font-size: 40px;
+ }
+ #counter .item h3 {
+   color: #ffffff;
+   text-transform: capitalize;
+   font-size: 18px;
+}
+ #counter .item .text {
+   width: auto;
+ }

@@ -1,0 +1,8 @@
+#blog-inn .blog {
+    padding: 100px 0 !important;
+    background: #1b2c40;
+}
+
+#blog-inn .blog-btn a {
+    display: none;
+}
